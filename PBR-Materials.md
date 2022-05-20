@@ -58,6 +58,11 @@
 [Grass_2](https://drive.google.com/file/d/1s-MPLSTL-J62tZbvRow-xCtlmZl83O5X/view?usp=sharing)
 
 
+<img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169590254-e8b2be6e-b75e-47a1-8484-5f696b799203.png">
+
+[Gravel_1](https://drive.google.com/file/d/1m_2i3S2sdDDBCCx72R3krjNoC9I7Y0dH/view?usp=sharing)
+
+
 <img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508817-4da20e6d-e792-481f-a46a-4309542d59e5.PNG">
 
 [Gravel_Footpath_1](https://drive.google.com/file/d/1wkkqcuLsc3wNFBDnjLRkFLTqfGuQ2pbe/view?usp=sharing)
@@ -66,6 +71,11 @@
 <img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169509051-f4e57dda-7dd3-4fc3-b0ce-cdda95ff2f59.PNG">
 
 [Metal_1](https://drive.google.com/file/d/1pINn3QI47N1QgmDH3c8Y0Vb4ORT3bf_J/view?usp=sharing)
+
+
+<img width="240" alt="Sample-1" src="https://user-images.githubusercontent.com/105801458/169590428-8c533fb6-ab7b-4ef0-9665-3da0400fd613.png">
+
+[Metal_2](https://drive.google.com/file/d/1rnXxCV7CEIAmGJXnjB622pijPKQHY3ig/view?usp=sharing)
 
 
 <img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169509240-e963be5e-b496-4656-a2fd-7288210ca63e.PNG">
@@ -81,3 +91,9 @@
 <img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169589115-14e96c3f-7a05-418d-bb8a-99017ac06a67.PNG">
 
 [Wood_2](https://drive.google.com/file/d/1DCle7eHLGBLRMzZjr_ylrjtB4W6PbLVm/view?usp=sharing)
+
+
+<img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169589518-4eec4248-50b3-4bc7-8119-c78821931c0b.PNG">
+
+[Wooden_Planks_1](https://drive.google.com/file/d/1advtHT7JSq4K6bbNtcj6JjS88CJIrNyu/view?usp=sharing)
+
