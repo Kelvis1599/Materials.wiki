@@ -78,6 +78,6 @@
 [Wood_1](https://drive.google.com/file/d/1m_5EbkLNrydx0JKcUi5vRDk2Ua-9kX1G/view?usp=sharing)
 
 
-<img width="492" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169589115-14e96c3f-7a05-418d-bb8a-99017ac06a67.PNG">
+<img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169589115-14e96c3f-7a05-418d-bb8a-99017ac06a67.PNG">
 
 [Wood_2](https://drive.google.com/file/d/1DCle7eHLGBLRMzZjr_ylrjtB4W6PbLVm/view?usp=sharing)
