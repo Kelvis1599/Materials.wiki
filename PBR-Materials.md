@@ -43,6 +43,11 @@
 [Cobblestone_2](https://drive.google.com/file/d/1SPR9_W3pAirQJ8PtZL0PaGA8cwN8lmlp/view?usp=sharing)
 
 
+<img width="603" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169594670-df02392a-142c-41cf-939f-7b2c6bb81f8d.png">
+
+[Cotton_1](https://drive.google.com/file/d/1xsQycDioknNIv2fCQoiKSm1M_8bT78hA/view?usp=sharing)
+
+
 <img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508342-b7a368da-1389-4d19-a73a-aca14799777f.PNG">
 
 [Footpath_1](https://drive.google.com/file/d/1csw4gVeGN17IJVYw1aJSK_jGlSVBP6Zn/view?usp=sharing)
