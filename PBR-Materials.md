@@ -45,7 +45,7 @@
 
 <img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508342-b7a368da-1389-4d19-a73a-aca14799777f.PNG">
 
-[Footpath](https://drive.google.com/file/d/1csw4gVeGN17IJVYw1aJSK_jGlSVBP6Zn/view?usp=sharing)
+[Footpath_1](https://drive.google.com/file/d/1csw4gVeGN17IJVYw1aJSK_jGlSVBP6Zn/view?usp=sharing)
 
 
 <img width="240" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508485-5c1b650d-6fb9-41b2-9e8a-119674ee980a.PNG">
