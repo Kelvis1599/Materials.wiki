@@ -33,3 +33,46 @@
 [Bush_3](https://drive.google.com/file/d/18QPm4mrQLnWRQ9onUNPLr44cN3pnM-9C/view?usp=sharing)
 
 
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508076-d8a60caa-d24c-429d-82ef-8bda0f90a2da.PNG">
+
+[Cobblestone_1](https://drive.google.com/file/d/153HNSkUvWqvBzTg7hSbyo8N4wDOwa7eB/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508192-5511fa0f-935d-4318-b591-b1d6ba4cf416.PNG">
+
+[Cobblestone_2](https://drive.google.com/file/d/1SPR9_W3pAirQJ8PtZL0PaGA8cwN8lmlp/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508342-b7a368da-1389-4d19-a73a-aca14799777f.PNG">
+
+[Footpath](https://drive.google.com/file/d/1csw4gVeGN17IJVYw1aJSK_jGlSVBP6Zn/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508485-5c1b650d-6fb9-41b2-9e8a-119674ee980a.PNG">
+
+[Grass_1](https://drive.google.com/file/d/18J02FIU5FZE6pE8O8KR1DfUnL8greHFR/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508655-4c9749d0-b640-41f1-830f-b08f80f43c24.PNG">
+
+[Grass_2](https://drive.google.com/file/d/1s-MPLSTL-J62tZbvRow-xCtlmZl83O5X/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169508817-4da20e6d-e792-481f-a46a-4309542d59e5.PNG">
+
+[Gravel_Footpath_1](https://drive.google.com/file/d/1wkkqcuLsc3wNFBDnjLRkFLTqfGuQ2pbe/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169509051-f4e57dda-7dd3-4fc3-b0ce-cdda95ff2f59.PNG">
+
+[Metal_1](https://drive.google.com/file/d/1pINn3QI47N1QgmDH3c8Y0Vb4ORT3bf_J/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169509240-e963be5e-b496-4656-a2fd-7288210ca63e.PNG">
+
+[Moss_1](https://drive.google.com/file/d/1dDY8vhJ80XIUy_IKvXNv1dDUcbSyIckB/view?usp=sharing)
+
+
+<img width="120" alt="Sample" src="https://user-images.githubusercontent.com/105801458/169509432-e328174f-1ac1-480c-be8f-8d63039f7608.PNG">
+
+[Wood_1](https://drive.google.com/file/d/1m_5EbkLNrydx0JKcUi5vRDk2Ua-9kX1G/view?usp=sharing)
